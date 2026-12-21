@@ -1,3 +1,4 @@
+// 2026-12-21: link label "Clan Structure Guide" renamed to match the new guide title.
 export type RelatedLink = { label: string; href: string };
 
 const INSTRUCTION_LINKS: RelatedLink[] = [
@@ -25,7 +26,7 @@ export function getProfileRelatedLinks(slug: string): RelatedLink[] {
     "clan-minority-groups": [
       { label: "MOJ Country Guidance", href: "/moj-country-guidance" },
       { label: "Clan Minority Asylum", href: "/case-types/clan-minority-asylum" },
-      { label: "Clan Structure Guide", href: "/guides/clan-structure-somalia-guide" },
+      { label: "Somali Clans and Tribes Explained", href: "/guides/clan-structure-somalia-guide" },
       { label: "Mogadishu Return", href: "/regions/mogadishu-return" },
       { label: "Benadiri (Glossary)", href: "/glossary#benadiri" },
     ],
@@ -195,7 +196,7 @@ export function getCaseTypeRelatedLinks(slug: string): RelatedLink[] {
     ],
     "clan-minority-asylum": [
       { label: "Clan Minority Groups", href: "/asylum-profiles/clan-minority-groups" },
-      { label: "Clan Structure Guide", href: "/guides/clan-structure-somalia-guide" },
+      { label: "Somali Clans and Tribes Explained", href: "/guides/clan-structure-somalia-guide" },
       { label: "Mogadishu Return", href: "/regions/mogadishu-return" },
     ],
   };

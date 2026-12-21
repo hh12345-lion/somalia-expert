@@ -17,7 +17,8 @@ export const currentCpins: CpinEntry[] = [
   },
   {
     title: "Women Fearing GBV",
-    date: "Updated",
+    // Previous date: "Updated" (GOV.UK shows July 2024)
+    date: "July 2024",
     keyIssue: "FGM, forced marriage, domestic violence",
   },
   {
@@ -33,12 +34,18 @@ export const countryGuidanceCases = [
     summary: "Leading country guidance for Mogadishu return. Diaspora/clan support test.",
   },
   {
-    citation: "OA and Others [2022] UKUT 00033",
+    // Previous citation: "OA and Others [2022] UKUT 00033"
+    citation: "OA (Somalia) CG [2022] UKUT 00033 (IAC)",
     summary: "Updated country guidance on return to Somalia.",
   },
   {
     citation: "AMM and Others [2011] UKUT 445",
     summary: "FGM as persecution in Somalia. Humanitarian crisis and returnees.",
+  },
+  // Added 2026-12-21
+  {
+    citation: "ASA (Bajuni: correct approach; Sprakab reports) Somalia CG [2022] UKUT 00222 (IAC)",
+    summary: "How to assess a claim to be a Somali national of Bajuni origin: a holistic assessment in which no single factor, including language analysis, is decisive.",
   },
 ];
 

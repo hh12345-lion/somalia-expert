@@ -31,6 +31,11 @@ export const asylumProfiles: AsylumProfile[] = [
           "Somalia's social protection system is organised around clan membership. Major clans provide protection to their members through clan militias and political connections. Minority groups including the Benadiri, Gosha, Bantu, and occupational caste groups (Gaboye/Madhiban) lack this protection and are vulnerable to exploitation, violence, and discrimination from majority clan members without recourse to any effective protection. Expert witnesses assess the specific vulnerability of the appellant's clan group in their region of origin.",
       },
       {
+        question: "Is a minority clan member at risk on return to Mogadishu?",
+        answer:
+          "Not by minority status alone. In MOJ [2014] the Upper Tribunal found no clan-based risk in Mogadishu for minority clan members as such, but clan and family support remain relevant to whether a returnee can secure accommodation and a livelihood. The position outside Mogadishu depends on the region and who controls it.",
+      },
+      {
         question: "How does a Somalia expert witness assess clan membership?",
         answer:
           "Clan membership is assessed through a combination of factors: the appellant's claimed clan and sub-clan affiliation; their geographic origin (different regions have different clan distributions); their dialect and language; cultural and genealogical knowledge; and consistency with known patterns of clan displacement and settlement. Experienced Somalia experts can assess the plausibility of claimed clan identity.",

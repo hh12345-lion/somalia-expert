@@ -1,3 +1,4 @@
+// OA citation corrected 2026-12-21: previously "OA and Others"; the reported case is OA (Somalia) CG [2022] UKUT 00033 (IAC).
 export type GlossaryTerm = {
   term: string;
   slug: string;
@@ -120,10 +121,10 @@ export const glossaryTerms: GlossaryTerm[] = [
       "Capital of Somalia and seat of the Federal Government. Governed by MOJ country guidance framework. Al-Shabaab carries out regular attacks. Clan support or diaspora remittances essential for viable return.",
   },
   {
-    term: "OA and Others [2022]",
+    term: "OA (Somalia) [2022]",
     slug: "oa-and-others-2022",
     definition:
-      "OA and Others (Somalia) CG [2022] UKUT 00033. Updated country guidance on return to Somalia, refining MOJ application to specific profiles and addressing changed conditions since 2014.",
+      "OA (Somalia) CG [2022] UKUT 00033 (IAC). Updated country guidance on return to Somalia, refining MOJ application to specific profiles and addressing changed conditions since 2014.",
   },
   {
     term: "Puntland",

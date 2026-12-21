@@ -1,3 +1,4 @@
+// OA citation corrected 2026-12-21: previously "OA and Others"; the reported case is OA (Somalia) CG [2022] UKUT 00033 (IAC).
 import type { FAQ } from "@/lib/schema";
 
 export type Guide = {
@@ -25,9 +26,9 @@ export const guides: Guide[] = [
         ],
       },
       {
-        heading: "OA and Others [2022] Updates",
+        heading: "OA (Somalia) [2022] Updates",
         paragraphs: [
-          "OA and Others (Somalia) CG [2022] UKUT 00033 updated country guidance on return to Somalia, refining the application of MOJ to specific profiles and addressing changed conditions since 2014. Solicitors should cite both MOJ and OA in current appeals, with expert evidence addressing how 2025-2026 developments further affect the framework.",
+          "OA (Somalia) CG [2022] UKUT 00033 (IAC) updated country guidance on return to Somalia, refining the application of MOJ to specific profiles and addressing changed conditions since 2014. Solicitors should cite both MOJ and OA in current appeals, with expert evidence addressing how 2025-2026 developments further affect the framework.",
         ],
       },
       {
@@ -48,15 +49,30 @@ export const guides: Guide[] = [
   },
   {
     slug: "clan-structure-somalia-guide",
-    metaTitle: "Somali Clan Structure Guide",
+    // Previous metaTitle: "Somali Clan Structure Guide"
+    metaTitle: "Somali Clans and Tribes Explained",
+    // Previous metaDescription: "Solicitor's guide to Somali clan structure for expert evidence. Major clans, minority groups, clan protection mechanisms, and expert assessment methodology."
     metaDescription:
-      "Solicitor's guide to Somali clan structure for expert evidence. Major clans, minority groups, clan protection mechanisms, and expert assessment methodology.",
-    h1: "Somali Clan Structure: Expert Evidence Guide for Solicitors",
+      "Somali clans and tribes explained: the five clan families, sub-clans, Somaliland clans, minority groups, the 4.5 formula and why clan matters in asylum claims.",
+    // Previous h1: "Somali Clan Structure: Expert Evidence Guide for Solicitors"
+    h1: "Somali Clans and Tribes Explained: A Guide to Clan Structure",
     sections: [
+      // Added 2026-12-21. Sources: Wikipedia, Somali clans; ASA (Bajuni) Somalia CG [2022] UKUT 00222 (IAC); MOJ [2014] UKUT 442 (IAC).
+      {
+        heading: "How the Somali Clan System Works",
+        paragraphs: [
+          "Somali society is organised by descent through the father's line. A person's clan, often called by the Arabic-derived word qabiil, is traced through their father, and many Somalis can recite their lineage, the abtirsi or \"counting of fathers\", from their father back to the founding ancestor of their clan family.",
+          "The system has several levels: the clan family, the clan, the sub-clan, the lineage and, at the smallest level, the diya-paying group. A diya-paying group is a set of closely related lineages, usually a few hundred to a few thousand people, whose members pay or receive blood compensation (mag) together. In practice, protection and obligations mostly operate at the level of the sub-clan and the diya-paying group rather than the clan family as a whole.",
+          "In English, \"tribe\" and \"clan\" are often used interchangeably for these groups, and people searching for Somali tribes are usually looking for the clan families described below. In asylum work the more precise terms matter, because the question is usually which sub-clan and lineage the appellant belongs to and where that group lives.",
+        ],
+      },
       {
         heading: "Major Clan Families",
         paragraphs: [
-          "Somali society is organised into four major clan families: Hawiye (dominant in Mogadishu and central regions), Darod (including sub-clans in Puntland and Somaliland), Dir (including Isaaq in Somaliland), and Rahanweyn/Digil-Mirifle (south-west Somalia). Each clan family contains numerous sub-clans with distinct territorial affiliations.",
+          // Previous: "Somali society is organised into four major clan families: Hawiye (dominant in Mogadishu and central regions), Darod (including sub-clans in Puntland and Somaliland), Dir (including Isaaq in Somaliland), and Rahanweyn/Digil-Mirifle (south-west Somalia). ..."
+          "Most sources describe five main clan families: Hawiye, Darod, Dir, Isaaq and Rahanweyn (Digil and Mirifle). Some refer to four, and the grouping varies between sources. The Hawiye are dominant in Mogadishu and central Somalia, the Darod in Puntland and parts of the south and of Somaliland, the Isaaq in Somaliland, and the Rahanweyn in the south-west. The Hawiye, Darod, Dir and Isaaq are traditionally pastoralist, while the Rahanweyn are traditionally agro-pastoralist and many speak Maay rather than standard Somali. Each clan family contains numerous sub-clans with distinct territorial affiliations.",
+          "Examples of major sub-clans: Hawiye: Abgaal, Habar Gidir, Murusade, Hawadle and Ajuran. Darod: Marehan, Ogaden, and the Harti group (Majerteen, Dhulbahante and Warsangeli). Dir: Gadabursi, Issa and Biyomaal. Isaaq: Habar Awal, Garhajis (Habar Yunis and Eidagale) and Habar Je'lo. Rahanweyn: the Digil (including Geledi and Tunni) and the Mirifle.",
+          "There is no reliable census of Somalia by clan. Figures for the size of each clan family are disputed and often political, so no clan can safely be called the largest. Hawiye, Darod and Isaaq are each commonly described as among the largest.",
           "Clan membership determines access to protection, housing, employment, and dispute resolution. Major clan members can call on clan militias and political connections for protection. Minority groups outside the four major families lack these protection mechanisms.",
         ],
       },
@@ -64,6 +80,27 @@ export const guides: Guide[] = [
         heading: "Minority Groups",
         paragraphs: [
           "Minority groups include Benadiri (Reer Hamar), Gosha, Bantu, Gaboye/Madhiban (occupational castes), Bajuni, and Galgala. These groups face severe discrimination and lack clan militia protection. Expert witnesses assess whether the appellant belongs to a minority group and the specific vulnerability this creates in their region of origin.",
+          // Added 2026-12-21
+          "Minorities fall into two broad kinds. Occupational groups such as the Madhiban (also called Midgan or Gaboye), Tumal and Yibir were historically defined by hereditary trades, such as hunting, smithing and leatherwork, and by marrying within the group. They share Somali ancestry but have long been stigmatised by the majority clans. Other minorities, such as the Bantu (Jareer), Benadiri, Bajuni and Bravanese, have distinct ethnic or historical origins, and some speak languages other than standard Somali, such as Bajuni, a dialect of Swahili.",
+        ],
+      },
+      {
+        heading: "Somaliland Clans",
+        paragraphs: [
+          "In Somaliland the Isaaq are the majority clan family. The Gadabursi and Issa, both Dir, live mainly in the west, and the Dhulbahante and Warsangeli, both Darod (Harti), in the east, in the Sool and Sanaag regions that are also claimed by Puntland. In those disputed areas, a person's clan can affect which authority they are seen as aligned with.",
+        ],
+      },
+      {
+        heading: "The 4.5 Formula",
+        paragraphs: [
+          "Political power in Somalia's federal institutions has been shared using the \"4.5 formula\". Seats in the federal parliament are divided equally between four major clan families (Darod, Dir, Hawiye and Rahanweyn), with a half share for the minority groups together. The formula is widely criticised for entrenching the weaker position of minorities, and it is one reason why members of minority groups may have limited political protection.",
+        ],
+      },
+      {
+        heading: "Why Clan Matters in an Asylum Claim",
+        paragraphs: [
+          "In MOJ and Others (Return to Mogadishu) Somalia CG [2014] UKUT 442 (IAC) the Upper Tribunal found that being from a minority clan does not, by itself, create a risk in Mogadishu, but that clan and family support remain relevant to whether a returnee can find accommodation and a livelihood. Outside Mogadishu, clan affects the risk from armed groups and local authorities, and whether internal relocation is reasonable.",
+          "Where identity is disputed, ASA (Bajuni: correct approach; Sprakab reports) Somalia CG [2022] UKUT 00222 (IAC) requires a holistic assessment. Knowledge of life in Somalia, of Somali and of the Bajuni language are all weighed, and no single factor is decisive. Linguistic evidence should look at vocabulary, grammar and pronunciation, and compare the appellant's speech with Bajuni speakers of a similar age where possible.",
         ],
       },
       {
@@ -71,6 +108,39 @@ export const guides: Guide[] = [
         paragraphs: [
           "Somalia experts assess clan membership through claimed clan and sub-clan affiliation, geographic origin, dialect and language (Somali, Maay, af-Tunni), cultural and genealogical knowledge, and consistency with known displacement patterns. Reports address plausibility of claimed identity and protection availability on return.",
         ],
+      },
+    ],
+    // Added 2026-12-21
+    faqs: [
+      {
+        question: "How many clans are there in Somalia?",
+        answer:
+          "There is no fixed number. Most sources describe five main clan families (Hawiye, Darod, Dir, Isaaq and Rahanweyn), each divided into many clans, sub-clans and lineages, alongside several minority groups that sit outside this structure.",
+      },
+      {
+        question: "What is the biggest clan in Somalia?",
+        answer:
+          "There is no reliable census by clan, and claims about which clan is largest are disputed. Hawiye, Darod and Isaaq are each commonly described as among the largest.",
+      },
+      {
+        question: "Are Somali tribes and clans the same thing?",
+        answer:
+          "In everyday English, yes: \"tribe\" is often used for what Somalis call a clan (qabiil). Strictly, the main groups are clan families, which divide into clans, sub-clans and lineages.",
+      },
+      {
+        question: "What does qabiil (qabil) mean?",
+        answer:
+          "Qabiil is the word commonly used in Somali for clan, taken from Arabic. Asking someone's qabiil means asking which clan they belong to.",
+      },
+      {
+        question: "Which are the minority clans in Somalia?",
+        answer:
+          "Groups commonly described as minorities include the Benadiri (Reer Hamar), Bantu (Jareer), Bajuni, Bravanese, Ashraf, and occupational groups such as the Madhiban (Gaboye or Midgan), Tumal and Yibir.",
+      },
+      {
+        question: "What are the main clans in Somaliland?",
+        answer:
+          "The Isaaq are the majority. The Gadabursi and Issa (Dir) live mainly in the west, and the Dhulbahante and Warsangeli (Darod) in the east.",
       },
     ],
   },

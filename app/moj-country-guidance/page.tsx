@@ -1,4 +1,5 @@
 import { sectionPhotos } from "@/lib/page-photos";
+// OA citation corrected 2026-12-21: previously "OA and Others"; the reported case is OA (Somalia) CG [2022] UKUT 00033 (IAC).
 import Link from "next/link";
 import { PageShell } from "@/components/layout/PageShell";
 import { FAQSection } from "@/components/ui/FAQSection";
@@ -137,9 +138,9 @@ export default function MojCountryGuidancePage() {
           .
         </p>
 
-        <h2 className="mt-10 text-xl font-bold text-[#29324D]">OA and Others [2022]: Updated Country Guidance</h2>
+        <h2 className="mt-10 text-xl font-bold text-[#29324D]">OA (Somalia) [2022]: Updated Country Guidance</h2>
         <p className="mt-4 text-[#4B5168] leading-relaxed">
-          OA and Others (Somalia) CG [2022] UKUT 00033 updated country guidance on return to Somalia, refining MOJ
+          OA (Somalia) CG [2022] UKUT 00033 (IAC) updated country guidance on return to Somalia, refining MOJ
           application to specific profiles and addressing changed conditions since 2014. Solicitors should cite both
           MOJ and OA in current appeals, with expert evidence addressing how 2025-2026 developments further affect the
           framework. OA confirmed that the MOJ diaspora test continues to apply while recognising that security

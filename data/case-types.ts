@@ -1,3 +1,4 @@
+// OA citation corrected 2026-12-21: previously "OA and Others"; the reported case is OA (Somalia) CG [2022] UKUT 00033 (IAC).
 import type { FAQ } from "@/lib/schema";
 
 export type CaseType = {
@@ -44,7 +45,7 @@ export const caseTypes: CaseType[] = [
       "Somalia expert witness for Upper Tribunal appeals and country guidance. Updated MOJ framework, OA [2022], and 2025-2026 security developments.",
     h1: "Somalia Upper Tribunal Expert Witness UK",
     content: [
-      "Upper Tribunal proceedings involving Somali nationals often raise complex questions of country guidance application, including MOJ and Others [2014], OA and Others [2022], and AMM and Others [2011]. Expert evidence at UT level requires particularly rigorous sourcing and analysis given the precedential significance of UT decisions.",
+      "Upper Tribunal proceedings involving Somali nationals often raise complex questions of country guidance application, including MOJ and Others [2014], OA (Somalia) [2022], and AMM and Others [2011]. Expert evidence at UT level requires particularly rigorous sourcing and analysis given the precedential significance of UT decisions.",
       "UT cases may challenge existing country guidance in light of changed country conditions, including Al-Shabaab's 2025-2026 offensive, ATMIS withdrawal, and updated CPINs. Expert witnesses must demonstrate that their analysis reflects current conditions and explain any divergence from established country guidance.",
       "Oral evidence at Upper Tribunal hearings is common in Somalia cases where clan membership, diaspora support, or Al-Shabaab targeting are in dispute. Experts must be prepared to defend their methodology and conclusions under cross-examination.",
     ],

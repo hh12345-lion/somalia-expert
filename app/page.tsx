@@ -1,4 +1,5 @@
 import Image from "next/image";
+// OA citation corrected 2026-12-21: previously "OA and Others"; the reported case is OA (Somalia) CG [2022] UKUT 00033 (IAC).
 import Link from "next/link";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { JsonLd } from "@/components/ui/JsonLd";
@@ -99,7 +100,7 @@ export default function HomePage() {
           </h2>
           <div className="mt-6 max-w-3xl space-y-4 leading-relaxed text-[#4B5168]">
             <p>
-              MOJ and Others [2014], OA and Others [2022], July 2025 Mogadishu CPINs, and EUAA October 2025 guidance sit
+              MOJ and Others [2014], OA (Somalia) [2022], July 2025 Mogadishu CPINs, and EUAA October 2025 guidance sit
               beside a fast-moving Al-Shabaab picture. Mogadishu, Somaliland, Puntland, and south/central Somalia each
               raise different tests.
             </p>

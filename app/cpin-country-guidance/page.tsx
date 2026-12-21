@@ -22,7 +22,8 @@ const cpinFaqs = [
   {
     question: "Which Somalia CPINs are current in 2025-2026?",
     answer:
-      "Key current CPINs include Mogadishu: Al-Shabaab and Security Situation (July 2025), Humanitarian Situation in Mogadishu (July 2025), Women Fearing GBV (updated), and EUAA Country Guidance Somalia (October 2025, actors of protection chapter updated).",
+      // Previous answer: "Key current CPINs include Mogadishu: Al-Shabaab and Security Situation (July 2025), Humanitarian Situation in Mogadishu (July 2025), Women Fearing GBV (updated), and EUAA Country Guidance Somalia (October 2025, actors of protection chapter updated).",
+      "The current Somalia CPINs on GOV.UK are: Mogadishu: Al Shabab and the security situation (July 2025), Humanitarian situation in Mogadishu (July 2025), and Women fearing gender-based violence (July 2024). The CPIN on majority clans and minority groups was withdrawn in October 2022. The EUAA also publishes country guidance on Somalia.",
   },
   {
     question: "Can expert evidence challenge Home Office CPIN findings on Somalia?",
@@ -32,9 +33,11 @@ const cpinFaqs = [
 ];
 
 export const metadata = createMetadata({
-  title: "Somalia CPIN & Country Guidance 2025",
+  // Previous title: "Somalia CPIN & Country Guidance 2025"
+  title: "Somalia CPIN: Current Home Office Notes",
+  // Previous description: "Current Home Office CPINs and Somalia country guidance for UK practitioners: MOJ [2014], OA [2022], AMM [2011], Al-Shabaab, Mogadishu, and EUAA 2025."
   description:
-    "Current Home Office CPINs and Somalia country guidance for UK practitioners: MOJ [2014], OA [2022], AMM [2011], Al-Shabaab, Mogadishu, and EUAA 2025.",
+    "Current Somalia CPINs: Mogadishu security and humanitarian notes (July 2025) and women fearing GBV (July 2024), plus MOJ, OA, AMM and ASA country guidance.",
   path: "/cpin-country-guidance",
 });
 
@@ -104,6 +107,18 @@ export default function CpinCountryGuidancePage() {
           For a detailed analysis of MOJ [2014], see our{" "}
           <Link href="/moj-country-guidance" className="font-semibold text-[#29324D] hover:underline">
             MOJ country guidance pillar page
+          </Link>
+          .
+        </p>
+
+        {/* Added 2026-12-21 */}
+        <h2 className="mt-10 text-xl font-bold text-[#29324D]">Withdrawn: Somalia Clans CPIN</h2>
+        <p className="mt-4 text-[#4B5168] leading-relaxed">
+          The Home Office withdrew its CPIN on majority clans and minority groups in south and central Somalia on 17
+          October 2022 and has not replaced it. Clan and minority claims now rely on the country guidance cases, the
+          EUAA material and expert evidence. See our{" "}
+          <Link href="/guides/clan-structure-somalia-guide" className="font-semibold text-[#29324D] hover:underline">
+            guide to Somali clans and tribes
           </Link>
           .
         </p>
