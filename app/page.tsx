@@ -46,7 +46,8 @@ export default function HomePage() {
             </p>
             <ul className="mt-8 space-y-3 text-[1.05rem] text-navy">
               {[
-                "Practice Direction paragraph 10 and CPR Part 35 compliant reports",
+                // Replaced 23 Dec 2026: "Practice Direction paragraph 10 and CPR Part 35 compliant reports",
+                "Reports that follow section 9 of the Practice Direction and CPR Part 35",
                 "MOJ, OA, July 2025 Mogadishu CPINs, and EUAA October 2025 guidance",
                 "SLAB (Scotland) and LAA (England & Wales) funding packs",
               ].map((t) => (
@@ -114,7 +115,8 @@ export default function HomePage() {
             {[
               {
                 t: "Tribunal-ready",
-                d: "Methodology, sources, and limits of opinion written for Immigration Tribunal Practice Direction paragraph 10.",
+                // Replaced 23 Dec 2026: d: "Methodology, sources, and limits of opinion written for Immigration Tribunal Practice Direction paragraph 10.",
+                d: "Methodology, sources, and limits of opinion written for section 9 of the First-tier Tribunal Practice Direction.",
               },
               {
                 t: "Current stack",

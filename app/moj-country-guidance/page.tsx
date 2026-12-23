@@ -186,12 +186,13 @@ export default function MojCountryGuidancePage() {
         </p>
 
         <h2 className="mt-10 text-xl font-bold text-[#29324D]">Expert Reports and MOJ Analysis</h2>
+        {/* Replaced 23 Dec 2026: relocation alternatives. Reports comply with CPR Part 35 and Immigration Tribunal Practice Direction paragraph 10. */}
         <p className="mt-4 text-[#4B5168] leading-relaxed">
           Expert witnesses applying the MOJ framework must provide independent analysis beyond CPIN reproduction. Reports
           address: the appellant&apos;s clan background and Mogadishu connections; diaspora remittance viability; personal
           profile risk factors; current security conditions including Al-Shabaab territorial control; and internal
-          relocation alternatives. Reports comply with CPR Part 35 and Immigration Tribunal Practice Direction
-          paragraph 10.
+          relocation alternatives. Reports comply with CPR Part 35 and section 9 of the First-tier Tribunal
+          Practice Direction of 1 November 2024.
         </p>
         <p className="mt-4 text-[#4B5168] leading-relaxed">
           To instruct a Somalia expert for MOJ analysis, see our{" "}

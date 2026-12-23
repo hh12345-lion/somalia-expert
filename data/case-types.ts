@@ -21,7 +21,8 @@ export const caseTypes: CaseType[] = [
     h1: "Somalia FTT Asylum Appeal Expert Witness UK",
     content: [
       "First-tier Tribunal asylum appeals involving Somali nationals require expert evidence addressing the appellant's specific profile against current country conditions. Somalia is one of the most legally complex asylum jurisdictions in the UK system, with MOJ country guidance, Article 15(c) analysis for south/central Somalia, and separate frameworks for Somaliland and Puntland.",
-      "Expert reports for FTT proceedings must comply with CPR Part 35 and Immigration Tribunal Practice Direction paragraph 10. Reports address the matters raised in the letter of instruction, cite verifiable sources including July 2025 CPINs and EUAA October 2025 country guidance, and provide independent analysis beyond generic Home Office positions.",
+      // Replaced 23 Dec 2026: "Expert reports for FTT proceedings must comply with CPR Part 35 and Immigration Tribunal Practice Direction paragraph 10. Reports address the matters raised in the letter of instruction, cite verifiable sources including July 2025 CPINs and EUAA October 2025 country guidance, and provide independent analysis beyond generic Home Office positions.",
+      "Expert reports for FTT proceedings must comply with CPR Part 35 and section 9 of the First-tier Tribunal Practice Direction of 1 November 2024. Reports address the matters raised in the letter of instruction, cite verifiable sources including July 2025 CPINs and EUAA October 2025 country guidance, and provide independent analysis beyond generic Home Office positions.",
       "Common FTT issues include clan membership assessment, MOJ diaspora test application, Al-Shabaab targeting risk, FGM and gender-based violence, and internal relocation viability. Expert witnesses with prior tribunal acceptance in Somalia cases provide evidential reliability that strengthens the appellant's case.",
     ],
     faqs: [

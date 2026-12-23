@@ -60,6 +60,7 @@ export const services: Service[] = [
     title: "Oral Evidence at Tribunal",
     navLabel: "Oral Evidence",
     description:
-      "Qualified Somalia experts available for oral evidence at First-tier Tribunal and Upper Tribunal hearings. CPR Part 35 compliant with Immigration Tribunal Practice Direction paragraph 10 requirements.",
+      // Replaced 23 Dec 2026: "Qualified Somalia experts available for oral evidence at First-tier Tribunal and Upper Tribunal hearings. CPR Part 35 compliant with Immigration Tribunal Practice Direction paragraph 10 requirements.",
+      "Qualified Somalia experts available for oral evidence at First-tier Tribunal and Upper Tribunal hearings. Reports follow CPR Part 35 and section 9 of the First-tier Tribunal Practice Direction.",
   },
 ];

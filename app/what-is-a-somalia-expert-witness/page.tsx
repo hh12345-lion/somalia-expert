@@ -62,8 +62,10 @@ export default function WhatIsSomaliaExpertWitnessPage() {
         </p>
 
         <h2 className="mt-10 text-xl font-bold text-[#29324D]">Report Standards</h2>
+        {/* Replaced 23 Dec 2026: Somalia expert reports comply with CPR Part 35 and Immigration Tribunal Practice Direction paragraph 10. */}
         <p className="mt-4 text-[#4B5168] leading-relaxed">
-          Somalia expert reports comply with CPR Part 35 and Immigration Tribunal Practice Direction paragraph 10.
+          Somalia expert reports comply with CPR Part 35 and section 9 of the First-tier Tribunal Practice
+          Direction of 1 November 2024.
           Reports cite verifiable sources including July 2025 CPINs, EUAA October 2025 country guidance, MOJ and OA
           country guidance decisions, UN reports, and field research. Experts distinguish fact from opinion and do not
           express views on the appellant&apos;s credibility or ultimate refugee status.

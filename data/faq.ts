@@ -39,7 +39,8 @@ export const siteFaqs: FAQ[] = [
   {
     question: "What is a Somalia expert witness?",
     answer:
-      "A Somalia expert witness provides independent country condition reports for UK immigration tribunals. Experts assess clan structure, Al-Shabaab risk, MOJ framework application, FGM prevalence, Mogadishu return viability, and regional conditions in Somaliland and Puntland. Reports comply with CPR Part 35 and Immigration Tribunal Practice Direction paragraph 10.",
+      // Replaced 23 Dec 2026: "A Somalia expert witness provides independent country condition reports for UK immigration tribunals. Experts assess clan structure, Al-Shabaab risk, MOJ framework application, FGM prevalence, Mogadishu return viability, and regional conditions in Somaliland and Puntland. Reports comply with CPR Part 35 and Immigration Tribunal Practice Direction paragraph 10.",
+      "A Somalia expert witness provides independent country condition reports for UK immigration tribunals. Experts assess clan structure, Al-Shabaab risk, MOJ framework application, FGM prevalence, Mogadishu return viability, and regional conditions in Somaliland and Puntland. Reports comply with CPR Part 35 and section 9 of the First-tier Tribunal Practice Direction of 1 November 2024.",
   },
   {
     question: "How do I instruct a Somalia expert witness?",
